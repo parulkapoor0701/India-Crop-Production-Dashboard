@@ -1,2 +1,3 @@
 # India-Crop-Production-Dashboard
-Interactive Power BI dashboard analyzing India's agricultural crop production.
+An interactive Power BI dashboard analyzing India's agricultural crop production.
+The project focuses on transforming raw agricultural data into meaningful business insights through interactive visualisations, KPI reporting and geographic analysis.
